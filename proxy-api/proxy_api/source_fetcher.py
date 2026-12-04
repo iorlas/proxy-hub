@@ -71,3 +71,5 @@ async def fetch_all_sources() -> list[Proxy]:
                 proxies.append(Proxy(addr=addr, source=source, protocol=protocol))
 
     return proxies
+
+https://raw.githubusercontent.com/zionaube512-sudo/live-vps-proxies/main/socks5.txt
